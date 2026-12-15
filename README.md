@@ -26,7 +26,9 @@ Ngoài gói, từng tính năng (Boss tộc, Boss NL, Ảo Cảnh, Võ Đài, Ch
 
 ## Liên hệ
 
-Admin: **hungnm** · **0964119569** (Zalo). Nhắn để đăng ký, gia hạn hoặc báo lỗi.
+Admin: **hungnm**. Quét mã bằng Zalo để nhắn tin: đăng ký, gia hạn gói, báo lỗi.
+
+<img src="zalo-qr.png" alt="QR Zalo admin hungnm" width="220">
 
 ## Lưu ý
 
