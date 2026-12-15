@@ -1,31 +1,31 @@
-# Vua Pháp Thuật · Desktop
+# VPT · Tool Vua Pháp Thuật
 
-Bản cài desktop (Electron + Ruffle) để chơi Vua Pháp Thuật, mỗi cửa sổ là một phiên game độc lập.
+Tool tự động cho Vua Pháp Thuật trên Windows: Manager quản lý nhiều tài khoản game, mỗi tài khoản chạy trong cửa sổ Flash riêng, có group tự chạy theo giờ và tự PT.
 
 ## Tải về
 
-Vào [Releases](../../releases/latest) và chọn file theo máy:
-
-| Máy | File |
-|---|---|
-| macOS Apple Silicon (M1/M2/M3…) | `VuaPhapThuat-<phiên bản>-mac-arm64.dmg` (hoặc `.zip`) |
-| Windows 64-bit | `VuaPhapThuat-<phiên bản>-win-x64.zip` |
-
-`SHA256SUMS.txt` trong mỗi release dùng để kiểm tra file tải về.
+Vào [bản mới nhất](../../releases/latest) và tải **`VPT-Setup-<phiên bản>.exe`** (Windows 64-bit).
 
 ## Cài đặt
 
-**macOS:** mở file `.dmg`, kéo app vào Applications. App chưa ký Apple Developer ID nên lần đầu cần **chuột phải → Open → Open**.
+1. Chạy `VPT-Setup-<phiên bản>.exe`. Bản cài cho riêng tài khoản Windows đang dùng, không cần quyền admin.
+2. Nếu Windows SmartScreen cảnh báo: bấm **More info → Run anyway**.
+3. Mở **VPT**, đăng nhập bằng tài khoản được cấp.
 
-**Windows:** giải nén `.zip` ra một thư mục rồi chạy `Vua Phap Thuat.exe`. App chưa ký số nên Windows SmartScreen có thể cảnh báo: bấm **More info → Run anyway**.
+Từ bản 3.2.0, app tự kiểm tra và cập nhật bản mới khi mở.
 
-## Sử dụng
+## Gói
 
-- Dán link vào game (link loader) và bấm **Mở game**. App không lưu mật khẩu; link chỉ nằm trong phiên đang chạy.
-- **Tệp → Cửa sổ mới** (Cmd/Ctrl+N) để chơi thêm tài khoản khác trong cửa sổ riêng.
-- Cấu hình Auto được lưu chung cho mọi cửa sổ và giữ lại khi đóng app.
+| Gói | Gồm |
+|---|---|
+| **Free** | Các tính năng cơ bản: Daily, Auto, Nhiệm vụ, TBD, bắt pet, Boss Thế Giới, Giác Đấu, Đố vui, các tiện ích khác. 1 tài khoản game, 1 máy |
+| **Cơ bản** | Free + Group Daily tổ đội, Group Daily cá nhân, Group TBD, Group Đổi NL, Mua đồ limit |
+| **Full** | Mọi tính năng |
 
-## Giới hạn
+Ngoài gói, từng tính năng (Boss tộc, Boss NL, Ảo Cảnh, Võ Đài, Chu Ma Điện, Câu cá, Bí Cảnh, Farm EXP, Tua siêu tốc…) có thể được bật riêng cho tài khoản, có ngày hết hạn. Event team chỉ cần người dẫn đội có tính năng. Liên hệ admin để đăng ký và gia hạn.
 
-- macOS Intel chưa có bản riêng.
-- Bản Windows là zip portable, chưa có bộ cài.
+## Lưu ý
+
+- Mỗi gói giới hạn số tài khoản game chạy cùng lúc và số máy. Đổi máy thì báo admin để gỡ máy cũ.
+- Tính năng hết hạn sẽ tự tắt đúng giờ; gia hạn xong tool nhận lại trong vòng 30 phút.
+- Ghi chú từng phiên bản: xem [Releases](../../releases).
