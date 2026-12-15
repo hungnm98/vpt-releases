@@ -26,11 +26,7 @@ Ngoài gói, từng tính năng (Boss tộc, Boss NL, Ảo Cảnh, Võ Đài, Ch
 
 ## Liên hệ
 
-Admin: **hungnm** · Zalo [0964119569](https://zalo.me/0964119569)
-
-<img src="zalo-qr.png" alt="QR Zalo 0964119569" width="200">
-
-Quét QR bằng Zalo để nhắn tin đăng ký, gia hạn hoặc báo lỗi.
+Admin: **hungnm** · **0964119569** (Zalo). Nhắn để đăng ký, gia hạn hoặc báo lỗi.
 
 ## Lưu ý
 
