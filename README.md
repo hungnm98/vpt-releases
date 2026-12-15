@@ -22,7 +22,15 @@ Từ bản 3.2.0, app tự kiểm tra và cập nhật bản mới khi mở.
 | **Cơ bản** | Free + Group Daily tổ đội, Group Daily cá nhân, Group TBD, Group Đổi NL, Mua đồ limit |
 | **Full** | Mọi tính năng |
 
-Ngoài gói, từng tính năng (Boss tộc, Boss NL, Ảo Cảnh, Võ Đài, Chu Ma Điện, Câu cá, Bí Cảnh, Farm EXP, Tua siêu tốc…) có thể được bật riêng cho tài khoản, có ngày hết hạn. Event team chỉ cần người dẫn đội có tính năng. Liên hệ admin để đăng ký và gia hạn.
+Ngoài gói, từng tính năng (Boss tộc, Boss NL, Ảo Cảnh, Võ Đài, Chu Ma Điện, Câu cá, Bí Cảnh, Farm EXP, Tua siêu tốc…) có thể được bật riêng cho tài khoản, có ngày hết hạn. Event team chỉ cần người dẫn đội có tính năng. Liên hệ admin (bên dưới) để đăng ký và gia hạn.
+
+## Liên hệ
+
+Admin: **hungnm** · Zalo [0964119569](https://zalo.me/0964119569)
+
+<img src="zalo-qr.png" alt="QR Zalo 0964119569" width="200">
+
+Quét QR bằng Zalo để nhắn tin đăng ký, gia hạn hoặc báo lỗi.
 
 ## Lưu ý
 
