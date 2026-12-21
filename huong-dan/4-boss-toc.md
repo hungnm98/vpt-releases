@@ -2,89 +2,123 @@
 
 [← Daily](3-daily.md) · [Mục lục](README.md) · [Tiếp: Boss NL →](5-boss-nl.md)
 
-Cần gói có tính năng **Boss tộc**. Chỉ người dẫn đội cần có tính năng này.
+Cần gói có tính năng **Boss tộc**. Chỉ người làm chủ pt cần có.
+
+Số màu đỏ trên mỗi ảnh khớp với số của từng bước bên dưới.
 
 ## Sự kiện trong game
 
-Bảo Vệ Vô Ưu diễn ra từ **Thứ 2 đến Thứ 6, 19:00–20:00**, chỉ ở **kênh 3, 4, 5**.
+Bảo Vệ Vô Ưu diễn ra **Thứ 2 đến Thứ 6, 19:00–20:00**, chỉ ở **kênh 3, 4, 5**.
 
 - 19h, mỗi map tộc ra 10 Mìn Khủng Bố. Gỡ hết mìn thì map ra 10 Binh Sĩ Tiểu Đội Tập Kích.
 - Mỗi con chết thì 12 phút sau hồi sinh ở chỗ cũ.
-- Cứ 10 con chết thì ra 1 Tinh Anh.
-- Lê Dương Bắc ra Hải Tặc cùng giờ (có Thủ Lĩnh Hải Tặc), được tính như boss tộc.
+- Cứ 10 con chết thì ra 1 **Tinh Anh**.
+- Lê Dương Bắc ra **Hải Tặc** cùng giờ, có Thủ Lĩnh Hải Tặc, được tính như boss tộc.
 
-Có 6 map tộc: Bàn Địa, Liêu Vân, Linh Vũ, Huyền Lâm, Lưu Hỏa, Thiên Khung. Thêm Lê Dương Bắc là 7 map.
+Có 7 map: 6 map tộc (Bàn Địa, Liêu Vân, Linh Vũ, Huyền Lâm, Lưu Hỏa, Thiên Khung) và Lê Dương Bắc.
 
-## Cách group chạy
+## Group làm gì
 
-- Cả group vào **một tổ đội** trên một kênh.
-- **Chủ pt** cầm key và đi đánh theo thứ tự map. Các thành viên đi theo bằng phù nhóm và đánh cùng bằng Auto attack.
-- Group dùng lịch sự kiện cố định: **T2–T6, 18:45–20:30**. Tới giờ tự vào game, lập tổ đội, đánh tới 20h, rồi tắt game lúc 20:30.
+- Tới giờ, group tự mở game cho cả nhóm, vào đúng kênh, lập **một tổ đội**.
+- **Chủ pt** dẫn cả nhóm đi đánh lần lượt từng map, dùng phù nhóm để kéo mọi người theo.
+- Các thành viên tự đánh cùng bằng Auto attack.
+- 20h hết sự kiện, 20:30 group tắt game.
 
 ## Chuẩn bị
 
-1. Cài **Auto** (skill) cho từng nhân vật: xem [trang Auto](2-auto.md).
-2. Chủ pt có **phù nhóm cao cấp**. Chỉ trưởng nhóm dùng được phù nhóm.
-   - Hết phù mà không bật tham số trả Kim phiếu thì không chuyển được cả nhóm.
-   - Tool không bao giờ dùng vàng.
-3. Menu boss trong game ghi "đề nghị nhóm 3 người". Nên chạy 3 người trở lên.
+1. Cài **Auto** (chiêu đánh, hồi máu, hồi sinh) cho **từng nhân vật**: xem [trang Auto](2-auto.md).
+2. Chủ pt mang **phù nhóm cao cấp**. Chỉ trưởng nhóm dùng được phù nhóm.
+3. Nên đi **3 người trở lên**: menu boss trong game ghi "đề nghị nhóm 3 người".
 
-## Tạo group
+## Bước 1: tạo group
 
-1. Màn **Group**, bấm **+ Tạo group**, Kịch bản **Boss tộc (tổ đội)**.
-   - Ô **Tự chạy theo lịch sự kiện** tích sẵn. Giờ chạy cố định theo sự kiện, không cần đặt giờ.
+Màn **Group** › **+ Tạo group**. Tab **Chung**:
 
-   ![Tạo group Boss tộc](img/group-boss-toc-chung.png)
+![Boss tộc: Chung](img/gb-boss-toc-chung.png)
 
-2. Tab **Tham số**:
+1. **Kịch bản**: gõ `Boss tộc` rồi chọn **Boss tộc (tổ đội)**.
+2. **Tự chạy theo lịch sự kiện**: tích sẵn. Group tự chạy mỗi tối, không cần đặt giờ.
+3. Dòng **Lịch sự kiện**: giờ chạy cố định theo sự kiện (T2–T6, 18:45–20:30). Không sửa được.
 
-   ![Tham số Boss tộc](img/group-boss-toc-tham-so.png)
+Nhớ chọn đúng **Server** ở ô bên trái.
 
-   | Tham số | Mặc định | Ý nghĩa |
-   |---|---|---|
-   | Chờ đủ team khi có người chết / lạc | Bật | Tắt thì chủ pt đánh tiếp, người đó được đưa về giữa hai trận |
-   | Kênh (sự kiện ở kênh 3, 4, 5) | Kênh 3 | |
-   | Lấy dữ liệu thăm dò từ Manager | Bật | Dùng dữ liệu của group Thăm dò boss tộc cùng kênh (bên dưới) |
-   | Thứ tự map | 6 map tộc, Lê Dương Bắc cuối | Bấm ↑ ↓ hoặc kéo thả |
-   | Thăm dò khi rảnh | Bật | Lượt đầu đi hết các map, sau đó đứng chờ con chưa rõ giờ |
-   | Đánh Tinh Anh / Thủ Lĩnh Hải Tặc | Bật | |
-   | Đánh Hải Tặc ở Lê Dương Bắc | Bật | |
-   | Hết phù nhóm thì trả Kim phiếu để chuyển cả nhóm | Tắt | |
-   | Đánh xong boss chờ cả nhóm bơm đầy HP/MP | Bật | Chờ tối đa 3 giây |
+## Bước 2: tham số
 
-3. Tab **Nhân vật**: thêm các nhân vật, tích **Chủ pt (cầm key)** cho một người. Không tích thì người đầu tiên làm chủ pt.
+Tab **Tham số**:
 
-   ![Nhân vật Boss tộc](img/group-boss-toc-nhan-vat.png)
+![Boss tộc: Tham số](img/gb-boss-toc-tham-so.png)
 
-4. Bấm **Lưu**. Group tự chạy theo lịch. Muốn chạy ngay thì bấm **▶ Chạy tất cả**.
-   - Nút **⋯ › ⚡ Bật flash** mở sẵn game cho cả nhóm (đúng nhân vật, đúng kênh) trước giờ, để lúc bắt đầu nhanh hơn.
+1. **Kênh**: kênh sẽ đánh. Chỉ kênh 3, 4, 5 có sự kiện. Mặc định Kênh 3.
+2. **Lấy dữ liệu thăm dò từ Manager**: dùng thông tin boss do group Thăm dò (bước 5) gửi về. Nên để tích.
+3. **Thứ tự map**: map trên cùng đi trước. Kéo thả hoặc bấm ↑ ↓ để đổi.
+4. **Hết phù nhóm thì trả Kim phiếu để chuyển cả nhóm**: mặc định tắt. Tool không bao giờ dùng vàng.
 
-## Trong lúc chạy
+Các ô khác, nên để như mặc định:
 
-- Tool kiểm cả nhóm mỗi 3 giây: rớt mạng, sai kênh, chết, lạc map, ra khỏi tổ đội… Ai bị thì được hồi sinh, đưa về và mời lại vào nhóm.
+| Ô | Mặc định | Ý nghĩa |
+|---|---|---|
+| Chờ đủ team khi có người chết / lạc | Bật | Có người chết hoặc lạc thì chờ đưa về rồi mới đánh tiếp. Tắt thì chủ pt đánh tiếp, người đó được đưa về giữa hai trận |
+| Thăm dò khi rảnh | Bật | Lượt đầu đi hết các map, sau đó đứng chờ con chưa rõ giờ sống lại |
+| Đánh Tinh Anh / Thủ Lĩnh Hải Tặc | Bật | |
+| Đánh Hải Tặc ở Lê Dương Bắc | Bật | |
+| Đánh xong boss chờ cả nhóm bơm đầy HP/MP | Bật | Chờ tối đa 3 giây |
+| Bắt buộc | Bật | Tài khoản đang online ở máy khác thì đá ra để vào |
+
+## Bước 3: chọn nhân vật, chọn chủ pt
+
+Tab **Nhân vật**: **+ Thêm nhân vật**, tích các nhân vật đi đánh (tối đa 5).
+
+![Boss tộc: Nhân vật](img/gb-boss-toc-nhan-vat.png)
+
+1. Cột **Chủ pt (cầm key)**.
+2. Tích ô của **một** người làm chủ pt: người mạnh nhất, có phù nhóm.
+   - Không tích ai thì người đầu tiên làm chủ pt.
+
+Bấm **Lưu**.
+
+## Bước 4: chạy
+
+- Để **⏰ Lịch: bật** trên thẻ group: tối T2–T6 group tự chạy. Manager phải đang mở.
+- Muốn chạy ngay thì bấm **▶ Chạy tất cả** (chỉ có boss khi đang trong giờ sự kiện).
+- **⋯ › ⚡ Bật flash**: mở sẵn game cho cả nhóm trước giờ, để 19h vào đánh nhanh hơn.
+
+Trong lúc chạy:
+
+- Tool kiểm cả nhóm mỗi 3 giây: ai rớt mạng, sai kênh, chết, lạc map hay ra khỏi tổ đội thì được hồi sinh, đưa về, mời lại.
 - Chủ pt không vào được game thì người khác cầm key thay ("★ Cầm key thay chủ pt"). Chủ pt về thì lấy lại key.
-- 20h tool báo "Hết giờ sự kiện (20h).", cả nhóm đứng chờ tới 20:30 rồi group tắt game.
-- Kết quả ghi ở thẻ group và màn Log ("Boss tộc: kết quả · …"): số trận, boss tộc, Hải Tặc, Tinh Anh, mìn, EXP từng người.
+- 20h tool báo "Hết giờ sự kiện (20h).". Cả nhóm đứng chờ tới 20:30 rồi group tắt game.
+- Kết quả xem ở thẻ group và màn **Log** ("Boss tộc: kết quả · …"): số trận, boss tộc, Hải Tặc, Tinh Anh, mìn, EXP từng người.
 
-## Group Thăm dò boss tộc (không bắt buộc)
+## Bước 5 (không bắt buộc): group Thăm dò boss tộc
 
-Dùng thêm vài account khác đứng sẵn ở các map tộc để báo cho group Boss tộc biết boss nào đang sống, chết lúc nào. Nhờ vậy chủ pt không phải tự đi dò.
+Dùng thêm vài tài khoản phụ đứng sẵn ở các map tộc để báo boss nào đang sống, chết lúc nào. Chủ pt không phải tự đi dò nên đánh được nhiều hơn.
 
-- Kịch bản **Thăm dò boss tộc**. Mỗi nhân vật đứng yên ở một map.
-- Tab **Nhân vật**: chọn **Map thăm dò** và **Kênh** (mặc định "Tự chia") cho từng nhân vật.
-- Tham số:
-  - **Kênh thăm dò**: các kênh được chia.
-  - **Dừng lúc 20h**.
-  - **Gỡ mìn lúc 19h, để lại 1 quả**.
+Tạo group mới, kịch bản **Thăm dò boss tộc**.
+
+- Group này **không** có lịch sự kiện: bấm chạy trước 19h, hoặc đặt khung giờ ở tab Chung.
 - Phải **cùng server, cùng kênh** với group Boss tộc thì dữ liệu mới dùng được.
-- Group này không có lịch sự kiện: bấm chạy trước 19h, hoặc đặt lịch tay ở tab Chung.
 
-![Tham số Thăm dò boss tộc](img/group-tham-do-boss-toc-tham-so.png)
+![Thăm dò: Tham số](img/gd-tham-do-tham-so.png)
 
-## Tab Events › Boss tộc của account
+1. **Kênh thăm dò**: các kênh sẽ đứng dò. Các nhân vật cùng map được chia lần lượt vào các kênh đã tích.
+   - Muốn dò đúng kênh đang đánh thì chỉ tích kênh đó (ví dụ Kênh 3).
+2. **Dừng lúc 20h (hết sự kiện)**.
+3. **Gỡ mìn lúc 19h, để lại 1 quả**: map chưa ra boss thì gỡ bớt mìn, để lại một quả.
 
-![Tab Boss tộc](img/panel-boss-toc.png)
+![Thăm dò: Nhân vật](img/gd-tham-do-nhan-vat.png)
 
-- Dùng để chạy tay một account, hoặc xem dữ liệu boss từng map (biết bao nhiêu con, còn sống bao nhiêu).
-- Khi chạy qua group, các tham số group được dùng thay cho các ô ở tab này.
-- Nút **Xóa dữ liệu hôm nay** xoá dữ liệu boss đã ghi.
+1. Cột **Map thăm dò**: chọn map mỗi nhân vật đứng. Nên chia mỗi người một map khác nhau.
+   - Cột **Kênh** để **Tự chia** là được.
+
+## Tab Events › Boss tộc của tài khoản
+
+![Tab Boss tộc](img/p1-boss-toc.png)
+
+Dùng để chạy tay một tài khoản, hoặc xem tình hình boss từng map (biết bao nhiêu con, còn sống bao nhiêu).
+
+1. Tab **Events › Boss tộc**.
+2. **Cách đi**: phù nhóm, trả Kim phiếu khi hết phù, chạy bộ.
+3. **Lấy từ Manager**: dùng dữ liệu của group Thăm dò.
+4. **Xóa dữ liệu hôm nay**: xoá dữ liệu boss đã ghi.
+
+Khi chạy qua group, **tham số của group** được dùng thay cho các ô ở tab này.
