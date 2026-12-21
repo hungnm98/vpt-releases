@@ -14,6 +14,16 @@ Vào [bản mới nhất](../../releases/latest) và tải **`VPT-Setup-<phiên 
 
 Từ bản 3.2.0, app tự kiểm tra và cập nhật bản mới khi mở.
 
+## Hướng dẫn sử dụng
+
+Xem **[Hướng dẫn](huong-dan/README.md)**:
+
+1. [Bắt đầu: thêm account, vào game, mở Bảng điều khiển](huong-dan/1-bat-dau.md)
+2. [Auto: cài skill, đánh tự động, tìm quái](huong-dan/2-auto.md)
+3. [Daily: một account, group Daily cá nhân, Daily tổ đội](huong-dan/3-daily.md)
+4. [Group Boss tộc (tổ đội) và Thăm dò boss tộc](huong-dan/4-boss-toc.md)
+5. [Group Boss NL (tổ đội)](huong-dan/5-boss-nl.md)
+
 ## Gói
 
 | Gói | Gồm |
